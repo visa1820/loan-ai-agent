@@ -1,0 +1,17 @@
+fastapi 
+uvicorn 
+openai 
+langgraph 
+langchain 
+pydantic 
+python-dotenv
+python-multipart
+streamlit
+langchain-community
+langchain-openai
+faiss-cpu
+pydantic
+python-dotenv
+streamlit
+requests
+reportlab
